@@ -1,0 +1,3 @@
+﻿{"id": "q1", "question": "What is the retry limit and circuit breaker cooldown?", "expected_doc_ids": ["runbooks.md"], "answerable": true}
+{"id": "q2", "question": "What caused incident INC-2026-04 and how was it resolved?", "expected_doc_ids": ["incident_postmortem.md"], "answerable": true}
+{"id": "q3", "question": "What is the quantum encryption key rotation interval for Mars colonies?", "expected_doc_ids": [], "answerable": false}
